@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="UTF-8">
+   <title>Student-Todo</title>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+   
+   
+   
+   
+</head>
+<body>
+<header class="bg-success text-white text-center p-4 mb-4">
+<h2 class="gana">STUDENT-TODO_Crud</h2>
+</header>
+ <div class="container-fluid mt-5">
+    <div class="row">
+	  <div class="col-md-4 ">
+	    <div class="card">
+	    <div class="card-body">
+		  <form id="stdForm">
+		    <div class="form-group">
+			  <label for="fname">First Name* </label>
+			  <input type="text" class="form-control" id="fname" required>
+			  </div>
+			  <div class="form-group">
+			  <label for="lname">Last Name* </label>
+			  <input type="text" class="form-control" id="lname" required>
+			  </div>
+			  <div class="form-group">
+			  <label for="email">Email* </label>
+			  <input type="text" class="form-control" id="email" required>
+			  </div>
+			  <div class="form-group">
+			  <label for="contact">Contact* </label>
+			  <input type="text" class="form-control" id="contact" required>
+			  </div>
+			  <button type="submit" class="btn btn-outline-primary btn-sm btn-block" id="addStdBtn">Add Student Todo</button>
+			  <button type="button" class="btn btn-outline-success btn-sm btn-block d-none" id="updateStdBtn">Update Student Todo</button>
+			</form>
+	     </div>
+	  </div>
+  </div>
+
+<div class="col-md-8">
+ <div class="card">
+   <div class="card-body">
+     <table class="table table-bordered text-center">
+	    <thead>
+		   <tr>
+		     <th>SR.No</th>
+		     <th>First Name</th>
+		     <th>Last Name</th>
+		     <th>Email-ID</th>
+		     <th>Contact</th>
+		     <th>Edit
+			 <!-- <button class="btn btn-success btn-sm">Edit</button> -->
+			 </th>
+			 <!-- <button class="btn btn-danger btn-sm">Remove</button> -->
+		     <th>Remove
+			 </th>
+			 </tr>
+			 </thead>
+			 <tbody id="stdcontainer">
+			    <tr>
+				 <td>1</td>
+				 <td>ganesh</td>
+				 <td>bhalke</td>
+				 <td>ganesh23@gmail.com</td>
+				 <td>9322917510</td>
+				 <td><i class="fa-solid fa-pen-to-square text-success" onclick="onEdit(this)"></i></td>
+				 <td><i class="fa-solid fa-trash text-danger" onclick="onRemove(this)"></i></td>
+				 </tr>
+				</tbody>
+			 </table>
+			 </div>
+	       </div>
+		</div>
+
+</div>
+</div>
+
+<script src="./assets/js/app.js"></script>
+</body>
+</html>
